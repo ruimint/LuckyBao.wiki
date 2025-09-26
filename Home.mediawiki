@@ -1,0 +1,319 @@
+Welcome to the LuckyBao wiki!
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy | LuckyBao by Aladdin GiGa</title>
+  <meta name="description" content="Privacy Policy for LuckyBao by Aladdin GiGa. Learn what information we collect, how we use it, and your rights." />
+  <meta name="robots" content="index,follow" />
+  <link rel="icon" href="favicon.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2937; /* slate-800 */
+      --muted: #4b5563; /* gray-600 */
+      --border: #e5e7eb; /* gray-200 */
+      --primary: #dc2626; /* red-600 */
+      --accent: #f59e0b; /* amber-500 */
+      --card: #ffffff;
+      --code: #111827; /* gray-900 */
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #fff 0%, #fff7f7 100%);
+    }
+    .container { max-width: 920px; margin: 0 auto; padding: 24px; }
+    .title { margin: 8px 0 0; font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; }
+    .subtitle { margin: 8px 0 0; color: var(--muted); }
+    .badge { display: inline-block; padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; font-size: 12px; color: var(--muted); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    h2 { margin-top: 32px; font-size: 1.35rem; }
+    h3 { margin-top: 20px; font-size: 1.1rem; }
+    p { line-height: 1.75; }
+    ul { line-height: 1.75; }
+    code, pre { background: #f9fafb; border: 1px solid var(--border); border-radius: 8px; padding: 2px 6px; color: var(--code); }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .toc { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .toc h3 { margin: 0 0 8px; font-size: 0.95rem; }
+    .toc ul { margin: 0; padding-left: 16px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    th, td { border-bottom: 1px solid var(--border); padding: 12px; text-align: left; vertical-align: top; }
+    thead th { background: #fff5f5; }
+    footer { margin-top: 48px; border-top: 1px solid var(--border); }
+    .brand { font-weight: 700; color: var(--primary); }
+    .accent { color: var(--accent); }
+    @media (min-width: 960px) {
+      .grid { grid-template-columns: 280px 1fr; gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge">Last updated: September 26, 2025</span>
+      <h1 class="title">Privacy Policy</h1>
+      <p class="subtitle">for <span class="brand">LuckyBao</span> operated by Aladdin GiGa</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <aside class="toc">
+        <h3>Contents</h3>
+        <ul>
+          <li><a href="#who-we-are">Who we are</a></li>
+          <li><a href="#scope">Scope</a></li>
+          <li><a href="#data-we-collect">Information we collect</a></li>
+          <li><a href="#how-we-use">How we use information</a></li>
+          <li><a href="#legal-bases">Legal bases (EEA/UK)</a></li>
+          <li><a href="#sharing">How we share information</a></li>
+          <li><a href="#cookies">Cookies & tracking</a></li>
+          <li><a href="#retention">Retention</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#international">International transfers</a></li>
+          <li><a href="#your-rights">Your privacy rights</a></li>
+          <li><a href="#children">Children</a></li>
+          <li><a href="#dnt">Do Not Track</a></li>
+          <li><a href="#changes">Changes</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#summary">Data categories summary</a></li>
+        </ul>
+      </aside>
+
+      <section>
+        <div class="card" id="who-we-are">
+          <h2>Who we are</h2>
+          <p>
+            This Privacy Policy describes how Aladdin GiGa (doing business as <strong>LuckyBao</strong>, "we", "us", or "our") collects, uses, and shares information when you use our mobile application and website (collectively, the "Services").
+          </p>
+          <p>
+            Controller: <strong>Aladdin GiGa</strong><br />
+            Address: <strong>470 Summerview Lane, Richland, WA, USA</strong><br />
+            Contact email: <a href="mailto:ruimint@gmail.com">ruimint@gmail.com</a>
+          </p>
+        </div>
+
+        <div class="card" id="scope">
+          <h2>Scope</h2>
+          <p>
+            This Policy applies to personal information processed in connection with ordering food, browsing menus, managing your account, and related customer support offered through LuckyBao. By using the Services, you agree to the practices described here.
+          </p>
+        </div>
+
+        <div class="card" id="data-we-collect">
+          <h2>Information we collect</h2>
+          <h3>Information you provide</h3>
+          <ul>
+            <li>Account details, such as name, email address, password, and profile information.</li>
+            <li>Order and payment details, such as items in your cart, delivery/pickup preferences, and transaction identifiers from our payment processor (we do <em>not</em> store full card numbers).</li>
+            <li>Communications, such as support requests, feedback, and reviews.</li>
+          </ul>
+          <h3>Information collected automatically</h3>
+          <ul>
+            <li>Device and usage information, such as IP address, browser type, operating system, app version, and pages/screens visited.</li>
+            <li>Approximate location, derived from IP address or when you choose to share location for features like finding nearby stores (where enabled).</li>
+            <li>Cookies and similar technologies when you visit our website.</li>
+          </ul>
+          <h3>Information from third parties</h3>
+          <ul>
+            <li>Authentication and analytics services (e.g., Google/Firebase) may provide identifiers and aggregate usage metrics.</li>
+            <li>Payment processors (e.g., Stripe) provide payment status and tokenized identifiers to complete transactions securely.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="how-we-use">
+          <h2>How we use information</h2>
+          <ul>
+            <li>Provide, operate, and improve the Services, including menu browsing, ordering, and payments.</li>
+            <li>Authenticate users, secure accounts, and prevent fraud and abuse.</li>
+            <li>Process payments and fulfill orders.</li>
+            <li>Provide customer support and respond to inquiries.</li>
+            <li>Analyze usage to improve performance, reliability, and user experience.</li>
+            <li>Send transactional communications (e.g., order confirmations). With your consent where required, send marketing communications you can opt out of at any time.</li>
+            <li>Comply with legal obligations and enforce our terms.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="legal-bases">
+          <h2>Legal bases (EEA/UK)</h2>
+          <p>When applicable, we rely on these legal bases under the GDPR/UK GDPR:</p>
+          <ul>
+            <li><strong>Contract</strong>: to provide the Services and process your orders.</li>
+            <li><strong>Legitimate interests</strong>: to secure and improve our Services, prevent fraud, and analyze usage.</li>
+            <li><strong>Consent</strong>: for certain optional features (e.g., marketing emails, precise location where applicable). You can withdraw consent at any time.</li>
+            <li><strong>Legal obligation</strong>: to comply with applicable laws and requests from authorities.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="sharing">
+          <h2>How we share information</h2>
+          <p>We do not sell your personal information. We share it as needed to provide the Services and as required by law:</p>
+          <ul>
+            <li><strong>Service providers/Processors</strong> who process data on our behalf and under our instructions, including:</li>
+            <ul>
+              <li>Firebase (Google) for hosting, authentication, analytics, and database. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy & Security</a>.</li>
+              <li>Stripe for secure payment processing. See <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe Privacy Policy</a>.</li>
+            </ul>
+            <li><strong>Compliance and safety</strong>: to comply with legal process, enforce our terms, or protect rights, privacy, safety, or property.</li>
+            <li><strong>Business transfers</strong>: in connection with a merger, acquisition, or asset sale, subject to this Policy.</li>
+          </ul>
+          <p>We may share aggregated or de-identified information that cannot reasonably be used to identify you.</p>
+        </div>
+
+        <div class="card" id="cookies">
+          <h2>Cookies & tracking</h2>
+          <p>
+            We use cookies and similar technologies on our website to enable essential functionality, remember preferences, and understand how the site is used. You can manage cookies through your browser settings. Our mobile app primarily uses SDK-based storage and tokens rather than browser cookies.
+          </p>
+        </div>
+
+        <div class="card" id="retention">
+          <h2>Retention</h2>
+          <p>
+            We keep personal information for as long as necessary to provide the Services, fulfill the purposes described in this Policy, comply with legal obligations, resolve disputes, and enforce agreements. Retention periods vary by data type and context (e.g., order records may be retained for accounting and tax purposes).
+          </p>
+        </div>
+
+        <div class="card" id="security">
+          <h2>Security</h2>
+          <p>
+            We use administrative, technical, and physical safeguards designed to protect personal information. Data in transit is protected using standard encryption (TLS). No security measures are perfect, and we cannot guarantee absolute security.
+          </p>
+        </div>
+
+        <div class="card" id="international">
+          <h2>International data transfers</h2>
+          <p>
+            We may transfer personal information to countries other than your own, including the United States, where we and our service providers operate. When required, we implement appropriate safeguards such as Standard Contractual Clauses.
+          </p>
+        </div>
+
+        <div class="card" id="your-rights">
+          <h2>Your privacy rights</h2>
+          <h3>EEA/UK</h3>
+          <ul>
+            <li>Access, rectify, or erase your personal data.</li>
+            <li>Object to or restrict certain processing.</li>
+            <li>Data portability.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+            <li>Lodge a complaint with your local data protection authority.</li>
+          </ul>
+          <h3>United States (including California)</h3>
+          <ul>
+            <li>Right to know what categories of personal information we collect and use.</li>
+            <li>Right to access, correct, or delete certain personal information.</li>
+            <li>Right to opt out of the sale or sharing of personal information (we do not sell personal information).</li>
+            <li>Right to non-discrimination for exercising your rights.</li>
+          </ul>
+          <p>
+            To exercise your rights, contact us at <a href="mailto:ruimint@gmail.com">ruimint@gmail.com</a>. We may need to verify your identity before fulfilling certain requests.
+          </p>
+        </div>
+
+        <div class="card" id="children">
+          <h2>Children</h2>
+          <p>
+            Our Services are not intended for children under 13 (or under 16 in the EEA/UK), and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, please contact us and we will take appropriate steps to delete such information.
+          </p>
+        </div>
+
+        <div class="card" id="dnt">
+          <h2>Do Not Track</h2>
+          <p>
+            Some browsers offer a "Do Not Track" (DNT) signal. Because there is no industry standard for responding to DNT signals, our website does not respond to these signals. We will update this Policy if that changes.
+          </p>
+        </div>
+
+        <div class="card" id="changes">
+          <h2>Changes to this Policy</h2>
+          <p>
+            We may update this Policy from time to time. The "Last updated" date at the top indicates when this Policy was last revised. Material changes will be communicated through the Services or by other appropriate means.
+          </p>
+        </div>
+
+        <div class="card" id="contact">
+          <h2>Contact</h2>
+          <p>
+            Questions or requests? Contact us:<br />
+            Email: <a href="mailto:ruimint@gmail.com">ruimint@gmail.com</a><br />
+            Address: 470 Summerview Lane, Richland, WA, USA
+          </p>
+        </div>
+
+        <div class="card" id="summary">
+          <h2>Data categories summary (App/Website)</h2>
+          <div class="table-wrap">
+            <table aria-label="Data categories summary">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Examples</th>
+                  <th>Purpose</th>
+                  <th>Retention (typical)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Identifiers</td>
+                  <td>Account ID, email, device identifiers</td>
+                  <td>Account, security, analytics</td>
+                  <td>Life of account; shorter for logs</td>
+                </tr>
+                <tr>
+                  <td>Contact info</td>
+                  <td>Name, email</td>
+                  <td>Account, support, orders</td>
+                  <td>Life of account; legal retention for orders</td>
+                </tr>
+                <tr>
+                  <td>Commercial data</td>
+                  <td>Orders, items, transaction status</td>
+                  <td>Fulfillment, support, analytics</td>
+                  <td>As required by tax/accounting laws</td>
+                </tr>
+                <tr>
+                  <td>Payment data</td>
+                  <td>Tokenized payment IDs (via Stripe)</td>
+                  <td>Process payments</td>
+                  <td>Per processor policies; we don't store full card numbers</td>
+                </tr>
+                <tr>
+                  <td>Usage data</td>
+                  <td>App interactions, pages viewed</td>
+                  <td>Improve performance and UX</td>
+                  <td>Aggregated after short period</td>
+                </tr>
+                <tr>
+                  <td>Location (approx.)</td>
+                  <td>IP-based region</td>
+                  <td>Security, analytics, nearby features</td>
+                  <td>Short logs; not precise by default</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:12px; color: var(--muted); font-size: 0.95rem;">
+            Note: This summary is provided for transparency and convenience. The details above in this Policy control if there is any inconsistency.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container">
+    <p style="color: var(--muted);">&copy; <span id="year"></span> Aladdin GiGa. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Keep copyright year current
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
